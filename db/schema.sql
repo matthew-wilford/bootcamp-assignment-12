@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS favorite_songs (
+  id SERIAL PRIMARY KEY,
+  song_name VARCHAR(100) NOT NULL,
+  genre_name VARCHAR(50) NOT NULL
+);
